@@ -1,0 +1,117 @@
+/* Dashboard Page Styles */
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.dashboard-header {
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.stat-card .number {
+  font-size: 2rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.wills-section {
+  margin-top: 2rem;
+}
+
+.wills-section h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.wills-list {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.will-item {
+  border-bottom: 1px solid #eee;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.will-item:last-child {
+  border-bottom: none;
+}
+
+.will-info h4 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.will-info p {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.status-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.status-draft {
+  background: #ffeee5;
+  color: #c65100;
+}
+
+.status-active {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-executed {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.button:hover {
+  background: #0056b3;
+}

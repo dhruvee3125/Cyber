@@ -1,0 +1,27 @@
+{
+  "name": "cyberwill-blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain smart contracts for Digital Will System",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:localhost": "hardhat run scripts/deploy.js --network localhost",
+    "node": "hardhat node",
+    "verify": "hardhat verify"
+  },
+  "keywords": ["blockchain", "will", "smart-contracts"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "hardhat": "^2.17.0",
+    "ethers": "^6.10.0",
+    "@openzeppelin/hardhat-upgrades": "^2.0.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
